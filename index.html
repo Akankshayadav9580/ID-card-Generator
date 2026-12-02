@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional ID Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>✦ ID Studio</h2>
+    <span>Professional ID Card Generator</span>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <h1>Create Your Professional ID Card</h1>
+        <p>Enter your details, upload your photo and generate your ID card.</p>
+    </section>
+
+    <div class="workspace">
+
+        <!-- FORM SECTION -->
+        <section class="form-section">
+            <h2>Enter Your Details</h2>
+
+            <form id="idForm">
+
+                <label>Profile Photo</label>
+                <input type="file" id="photo" accept="image/*">
+
+                <label>Full Name *</label>
+                <input type="text" id="name" placeholder="Enter full name" required>
+
+                <label>Designation</label>
+                <input type="text" id="designation" placeholder="Enter designation">
+
+                <label>Employee ID *</label>
+                <input type="text" id="employeeId" placeholder="EMP-2026-001" required>
+
+                <label>Department</label>
+                <input type="text" id="department" placeholder="Enter department">
+
+                <label>Company / Institution *</label>
+                <input type="text" id="company" placeholder="Company name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="example@gmail.com">
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 9876543210">
+
+                <label>Blood Group</label>
+                <select id="blood">
+                    <option value="">Select Blood Group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                </select>
+
+                <label>Address</label>
+                <textarea id="address" placeholder="Enter address"></textarea>
+
+                <label>Issue Date</label>
+                <input type="date" id="issueDate">
+
+                <label>Expiry Date</label>
+                <input type="date" id="expiryDate">
+
+                <label>Card Theme</label>
+                <select id="theme">
+                    <option value="blue">Midnight Blue</option>
+                    <option value="green">Emerald Green</option>
+                    <option value="purple">Royal Purple</option>
+                    <option value="light">Clean White</option>
+                </select>
+
+                <button type="submit" class="generate-btn">
+                    Generate ID Card
+                </button>
+
+                <button type="reset" class="reset-btn" id="resetBtn">
+                    Reset Form
+                </button>
+
+            </form>
+        </section>
+
+        <!-- PREVIEW SECTION -->
+        <section class="preview-section">
+            <h2>ID Card Preview</h2>
+
+            <div class="id-card" id="idCard">
+
+                <div class="card-header">
+                    <h3 id="previewCompany">YOUR COMPANY</h3>
+                    <p>OFFICIAL IDENTIFICATION CARD</p>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="photo-box">
+                        <img id="previewPhoto"
+                             src=""
+                             alt="Profile photo">
+                        <span id="photoPlaceholder">👤</span>
+                    </div>
+
+                    <h2 id="previewName">Your Name</h2>
+                    <p id="previewDesignation">Your Designation</p>
+
+                    <div class="details">
+                        <p><b>Employee ID:</b> <span id="previewId">EMP-000</span></p>
+                        <p><b>Department:</b> <span id="previewDepartment">—</span></p>
+                        <p><b>Email:</b> <span id="previewEmail">—</span></p>
+                        <p><b>Phone:</b> <span id="previewPhone">—</span></p>
+                        <p><b>Blood Group:</b> <span id="previewBlood">—</span></p>
+                    </div>
+
+                </div>
+
+                <div class="card-footer">
+                    <div>
+                        <small>VALID UNTIL</small>
+                        <p id="previewExpiry">—</p>
+                    </div>
+                    <div class="verified">✦ VERIFIED</div>
+                </div>
+
+            </div>
+
+            <div class="download-buttons">
+                <button id="downloadBtn">⬇ Download PNG</button>
+                <button id="printBtn">🖨 Print / Save PDF</button>
+            </div>
+
+            <p id="status" aria-live="polite"></p>
+
+        </section>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f2f5fc;
+    color: #17213c;
+}
+
+.header {
+    background: #17264a;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    font-size: 23px;
+}
+
+.header span {
+    font-size: 13px;
+    color: #c4cce0;
+}
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro h1 {
+    font-size: 32px;
+    color: #1b2b52;
+}
+
+.intro p {
+    color: #77839b;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.form-section,
+.preview-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(30, 50, 90, 0.07);
+}
+
+.form-section h2,
+.preview-section h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 13px 0 6px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #dce2ed;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #4265e8;
+    box-shadow: 0 0 0 3px #4265e81a;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 65px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.generate-btn,
+.reset-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 17px;
+}
+
+.generate-btn {
+    background: #4265e8;
+    color: white;
+}
+
+.reset-btn {
+    background: #edf0f7;
+    color: #53617d;
+}
+
+/* ID CARD */
+
+.id-card {
+    width: 100%;
+    max-width: 420px;
+    min-height: 510px;
+    margin: 15px auto;
+    border-radius: 15px;
+    background: #17264a;
+    color: white;
+    overflow: hidden;
+    box-shadow: 0 12px 30px #17264a30;
+}
+
+.card-header {
+    padding: 22px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ffffff35;
+}
+
+.card-header h3 {
+    font-size: 19px;
+    overflow-wrap: anywhere;
+}
+
+.card-header p {
+    color: #a8baff;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 7px;
+}
+
+.card-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.photo-box {
+    width: 115px;
+    height: 125px;
+    border: 3px solid #88a4ff;
+    border-radius: 10px;
+    margin: 0 auto 12px;
+    background: #ffffff20;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.photo-box span {
+    font-size: 45px;
+}
+
+.card-body h2 {
+    font-size: 23px;
+    margin: 8px 0 3px;
+    overflow-wrap: anywhere;
+}
+
+.card-body > p {
+    color: #a8baff;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.details {
+    text-align: left;
+    margin: auto;
+    max-width: 310px;
+    border-top: 1px solid #ffffff30;
+    padding-top: 12px;
+}
+
+.details p {
+    font-size: 11px;
+    margin: 9px 0;
+    overflow-wrap: anywhere;
+}
+
+.details b {
+    color: #a8baff;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #ffffff30;
+    padding: 15px 20px;
+    margin-top: 5px;
+}
+
+.card-footer small {
+    color: #a8baff;
+    font-size: 9px;
+}
+
+.card-footer p {
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.verified {
+    color: #83d7bd;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* THEMES */
+
+.id-card.green {
+    background: #12463f;
+}
+
+.id-card.purple {
+    background: #34265c;
+}
+
+.id-card.light {
+    background: #f5f7fc;
+    color: #1d2b4a;
+}
+
+.id-card.light .card-header,
+.id-card.light .details,
+.id-card.light .card-footer {
+    border-color: #dce2ef;
+}
+
+.id-card.light .card-header p,
+.id-card.light .card-body > p,
+.id-card.light .details b,
+.id-card.light .card-footer small {
+    color: #4968db;
+}
+
+.id-card.light .photo-box {
+    background: #e7ebf4;
+    border-color: #4968db;
+}
+
+/* DOWNLOAD BUTTONS */
+
+.download-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.download-buttons button {
+    flex: 1;
+    padding: 13px 8px;
+    background: #4265e8;
+    color: white;
+    font-size: 12px;
+}
+
+.download-buttons button:last-child {
+    background: #17264a;
+}
+
+#status {
+    color: #25966d;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 12px;
+    min-height: 18px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .preview-section {
+        width: 100%;
+    }
+}
+
+@media(max-width: 550px) {
+    .header {
+        padding: 15px;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .intro h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        padding: 22px 12px;
+    }
+
+    .form-section,
+    .preview-section {
+        padding: 17px;
+    }
+
+    .download-buttons {
+        flex-direction: column;
+    }
+}
+
+/* PRINT */
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .header,
+    .intro,
+    .form-section,
+    .preview-section > h2,
+    .download-buttons,
+    #status {
+        display: none !important;
+    }
+
+    .container,
+    .workspace,
+    .preview-section {
+        display: block;
+        padding: 0;
+        margin: 0;
+        box-shadow: none;
+    }
+
+    .id-card {
+        margin: 20px auto;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    @page {
+        margin: 10mm;
+    }
+}
